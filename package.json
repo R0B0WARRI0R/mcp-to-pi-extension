@@ -1,0 +1,38 @@
+{
+  "name": "mcp-to-pi-extension",
+  "version": "1.0.0",
+  "description": "Convert MCP servers into Pi Coding Agent extensions",
+  "main": "dist/mcp-client.js",
+  "types": "dist/types.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/mcp-client.js",
+      "types": "./dist/types.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "node tests/mcp-client.test.js",
+    "dev": "tsc --watch"
+  },
+  "keywords": [
+    "pi",
+    "mcp",
+    "model-context-protocol",
+    "coding-agent",
+    "extension"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@mariozechner/pi-coding-agent": "^0.67.0",
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": ">=0.67.0"
+  }
+}
